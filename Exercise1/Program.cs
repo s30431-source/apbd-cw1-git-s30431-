@@ -18,7 +18,6 @@
 
             for (int i = 0; i < inputParts.Length; i++)
             {
-                // This is the specific error handling for Task 2
                 if (!int.TryParse(inputParts[i], out int result))
                 {
                     Console.WriteLine($"Error: '{inputParts[i]}' is not a valid integer.");
