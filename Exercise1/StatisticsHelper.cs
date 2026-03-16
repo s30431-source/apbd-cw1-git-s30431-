@@ -13,5 +13,15 @@
             }
             return (double)sum / values.Length;
         }
+        public static int CalculateMax(int[] values)
+        {
+            if (values == null || values.Length == 0) return 0;
+            int max = values[0];
+            foreach (var val in values)
+            {
+                if (val > max) max = val;
+            }
+            return max;
+        }
     }
 }
