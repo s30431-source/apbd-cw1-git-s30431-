@@ -18,10 +18,13 @@
 
             for (int i = 0; i < inputParts.Length; i++)
             {
-                if (int.TryParse(inputParts[i], out int result))
+                // This is the specific error handling for Task 2
+                if (!int.TryParse(inputParts[i], out int result))
                 {
-                    numbers[i] = result;
+                    Console.WriteLine($"Error: '{inputParts[i]}' is not a valid integer.");
+                    return; 
                 }
+                numbers[i] = result;
             }
 
             Console.WriteLine($"Successfully read {numbers.Length} numbers.");
